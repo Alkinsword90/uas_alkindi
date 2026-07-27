@@ -1,0 +1,7 @@
+VBOX/
+*.log
+*.vbox
+*.vbox-prev
+aplikasi-pos.rar
+*.vdi
+aplikasi-pos/
